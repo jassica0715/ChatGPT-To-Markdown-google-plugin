@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "ChatGPT to MarkDown plus",
-  "version": "5.5",
-  "description": "Export chat history from ChatGPT and Grok websites to normal format as Markdown, which can be opened via typora exactly.",
+  "version": "5.8",
+  "description": "Export and select conversations from ChatGPT, Grok, and Gemini as Markdown.",
   "permissions": [],
   "action": {
     "default_icon": {
@@ -24,6 +24,7 @@
         "https://gemini.google.com/*"
       ],
       "js": [
+        "chatgpt-conversation.js",
         "content.js"
       ],
       "run_at": "document_end"
